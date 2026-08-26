@@ -2,6 +2,21 @@
 
 The most detailed page in the app: not just how much traffic there is, but which socket and which process it belongs to, in which direction.
 
+## Installing
+
+This module is not part of the app download. Install it from **Settings →
+Modules**, by any of:
+
+- **Official list** - pick *Network* from the list the app ships;
+- **GitHub repo** - `FireStarsSoft/Bored-Manager-Network`, which installs the latest
+  release;
+- **From file** - the `network-<version>.zip` attached to a
+  [release](https://github.com/FireStarsSoft/Bored-Manager-Network/releases).
+
+It needs Bored Manager **0.4.0** or newer and installs switched **on**. Source,
+issues and changelog live in
+[FireStarsSoft/Bored-Manager-Network](https://github.com/FireStarsSoft/Bored-Manager-Network).
+
 ## What it adds
 
 | Where | What |

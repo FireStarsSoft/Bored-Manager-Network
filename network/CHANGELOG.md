@@ -2,6 +2,23 @@
 
 All notable changes to the Network module. Versions are independent of the app's.
 
+## 3.1.3
+
+- **The module now lives in its own repository** and is installed rather than
+  shipped: [FireStarsSoft/Bored-Manager-Network](https://github.com/FireStarsSoft/Bored-Manager-Network).
+  Bored Manager 0.4.3 is the first release that does not bundle it - get it
+  from Settings → Modules (the official list, `FireStarsSoft/Bored-Manager-Network`, or the
+  release zip). An install that already has the bundled version keeps working
+  untouched across the app update, and updating to 3.1.3 keeps its Host
+  tuning rules, its persisted sysctl file and its history: nothing about the
+  module's behaviour, manifest ids or stored shapes changed here.
+- README: an Installing section, since the module is no longer in the app
+  download, and a link back to the repository.
+- `minAppVersion` corrected to **0.4.0**. The manifest said `0.2.0`, but the
+  config store calls `ctx.onConfigChange`, which the app only provides from
+  0.4.0. On anything older the install passed the version gate and then threw
+  `ctx.onConfigChange is not a function` during activation.
+
 ## 3.1.2
 
 - README brought level with the v2 pages: no per-interface chart or session
