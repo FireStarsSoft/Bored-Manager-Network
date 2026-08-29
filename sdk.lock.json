@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "FireStarsSoft/Bored-Manager",
-  "ref": "v0.4.2",
+  "ref": "v0.5.0",
   "files": [
     {
       "from": "shared/app-settings.ts",
@@ -26,7 +26,7 @@
     {
       "from": "shared/modules.ts",
       "to": "shared/modules.ts",
-      "sha256": "9cda941718e26f4fd84d1ed3dac73a893c49553bb6c1815fac1286544fec376e"
+      "sha256": "1825bef82a42c82049314e46d0489de5b23c64f5d6b112420520e83f9b9f7744"
     },
     {
       "from": "shared/rpc.ts",
@@ -46,7 +46,7 @@
     {
       "from": "shared/types.ts",
       "to": "shared/types.ts",
-      "sha256": "39f9bda86e87ffd7720e613aec209abcd8e069a97c091050d0a65a687d713af5"
+      "sha256": "f535015452c7b1c90612e3a1bd49dbec520b95d5dfcfc93003ee3c2a1e1ab6d6"
     },
     {
       "from": "shared/validation.ts",
@@ -61,7 +61,7 @@
     {
       "from": "tests/helpers/module-harness.ts",
       "to": "tests/helpers/module-harness.ts",
-      "sha256": "fa31d112f07d6f79ed020f6782c5befe672734da11717f2504a32d66cd8777b1"
+      "sha256": "f2973307ab7a41666ed612473e8fab80343dc47ff8a2cf10f4019539df70da25"
     }
   ]
 }
